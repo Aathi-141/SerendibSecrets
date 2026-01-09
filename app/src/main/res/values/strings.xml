@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SerendibSecrets</string>
+
+    <!-- Common & Navigation Strings -->
+    <string name="back_button">Back</string>
+    <string name="next_button">Next</string>
+    <string name="skip_button">Skip</string>
+    <string name="back_button_desc">Navigate back</string>
+
+    <!-- Onboarding Screen 1 -->
+    <string name="onboarding1_logo_desc">Serendib Secrets App Logo</string>
+    <string name="onboarding1_welcome_text">Welcome to</string>
+    <string name="onboarding1_app_name">Serendib Secrets</string>
+    <string name="onboarding1_description">Discover Sri Lanka\'s timeless recipes, each with a secret tale from family kitchens to regal spreads. Begin your culinary journey!</string>
+    <string name="onboarding1_action_button">Discover Recipes</string>
+    <!-- Aliases (for XML compatibility) -->
+    <string name="welcome_to">Welcome to</string>
+    <string name="discover_recipes_button">Discover Recipes</string>
+
+    <!-- Onboarding Screen 2 -->
+    <string name="onboarding2_heading">Savor the flavors of Serendib</string>
+    <string name="onboarding2_image_desc">Illustration of Sri Lankan culinary traditions</string>
+    <string name="onboarding2_description">From sunrise breakfasts to royal lunches, twilight dinners, and beloved desserts – Sinhala, Tamil, and Muslim culinary traditions await</string>
+    <string name="sri_lanka_culinary_desc">Illustration showing Sri Lanka\'s rich culinary traditions</string>
+
+    <!-- Onboarding Screen 3 -->
+    <string name="onboarding3_heading">Every dish has a story</string>
+    <string name="onboarding3_image_desc">Illustration representing culinary stories and traditions</string>
+    <string name="onboarding3_description">Each recipe holds a tale passed through generations, flavored with memories, and seasoned with secrets</string>
+    <string name="onboarding3_action_button">Start Your Journey</string>
+    <!-- Aliases (for XML compatibility) -->
+    <string name="culinary_stories_desc">Illustration representing culinary stories and traditions</string>
+    <string name="start_journey_button">Start Your Journey</string>
+
+
+    <!-- Create Account Screen -->
+    <string name="logo_desc">Serendib Secrets logo</string>
+    <string name="serendib_secrets">Serendib Secrets</string>
+
+    <string name="create_account_title">Create an Account</string>
+    <string name="create_account_subtitle">Join us to discover Sri Lanka\'s culinary secrets</string>
+
+    <string name="register_email">✉️ Register using Email</string>
+    <string name="or_continue_with">or continue with</string>
+    <string name="google_sign_in">Google</string>
+    <string name="apple_sign_in">Apple</string>
+    <string name="existing_account_prompt">Already have an account? Login</string>
+
+    <string name="sign_up_title">Create Account</string>
+    <string name="sign_up_username_hint">Username</string>
+    <string name="sign_up_email_hint">Email</string>
+    <string name="sign_up_password_hint">Password</string>
+    <string name="sign_up_confirm_password_hint">Confirm Password</string>
+    <string name="sign_up_show_password_desc">Reveal password text</string>
+    <string name="sign_up_terms_text">By registering you agree to our terms and conditions</string>
+    <string name="sign_up_register_button">➕ Register</string>
+    <string name="sign_up_login_prompt">Already have an account? Login</string>
+
+<!-- Login Screen -->
+<string name="login_app_name">Serendib Secrets</string>
+<string name="login_heading">Welcome Back</string>
+<string name="login_subheading">Sign in to continue your culinary journey</string>
+<string name="login_username_hint">Username or Email</string>
+<string name="login_password_hint">Password</string>
+<string name="login_show_password_desc">Toggle password visibility</string>
+<string name="login_forgot_password">Forgot Password?</string>
+<string name="login_button">➡ Login</string>
+<string name="login_sign_up_prompt">Don\'t have an account? Sign Up</string>
+
+<!-- Welcome  Screen Strings -->
+<string name="welcome_user_title">Hey User! Ready to explore new recipes?</string>
+<string name="search_hint">Search recipes…</string>
+<string name="filter_icon_desc">Open filter settings</string>
+<string name="featured_recipe_label">🍛 Featured Recipe</string>
+<string name="kottu_image_desc">Kottu Roti</string>
+<string name="kottu_recipe_name">Kottu Roti</string>
+<string name="kottu_recipe_description">A popular Sri Lankan stir-fried flatbread dish enjoyed as a tasty street food favourite.</string>
+<string name="view_recipe_button">View Recipe →</string>
+<string name="explore_all_recipes_button">Explore All Recipes</string>
+
+<!-- Kottu Recipe Screen Strings -->
+<string name="back_button_desc_kottu">Navigate back</string>
+<string name="favorite_button_desc">Add to favorites</string>
+<string name="share_button_desc">Share recipe</string>
+<string name="kottu_rot_image_desc">Kottu Roti dish</string>
+<string name="kottu_rot_title">Kottu Roti</string>
+<string name="ingredients_tab">Ingredients</string>
+<string name="preparation_tab">Preparation</string>
+<string name="tips_tab">Tips</string>
+<string name="kottu_ingredients">3 cups Godhamba roti (or paratha/flatbread), chopped into small pieces\n2 tablespoons vegetable oil\n1 large onion, finely chopped\n2 cloves garlic, minced\n1-inch piece ginger, minced\n2 green chilies, sliced (adjust to taste)\n1 large carrot, grated or thinly sliced\n1 cup cabbage, finely shredded\n2 eggs, lightly beaten\n250g boneless chicken breast or thighs, diced\n2 tablespoons soy sauce\n1 tablespoon chili powder (adjust to taste)\n1 teaspoon turmeric powder\n1 teaspoon curry powder\nSalt and pepper to taste\nFresh curry leaves (optional)\nSpring onions or coriander leaves for garnish</string>
+<string name="kottu_preparation">Prepare the chicken: Heat 1 tablespoon oil in a large pan or wok over medium heat. Add the chicken pieces and cook until browned and cooked through (about 5-7 minutes). Season with salt, pepper, turmeric, chili powder, and curry powder. Remove chicken from the pan and set aside.\n\nCook the vegetables: In the same pan, add the remaining oil. Sauté the onions, garlic, ginger, and green chilies until fragrant and onions turn translucent.\n\nAdd the veggies: Toss in the grated carrot and shredded cabbage. Stir-fry for about 3-4 minutes until the vegetables are slightly softened but still crunchy.\n\nScramble the eggs: Push the veggies to one side of the pan. Pour the beaten eggs on the other side. Scramble the eggs gently until cooked, then mix them with the vegetables.\n\nCombine chicken and roti: Add the cooked chicken back to the pan and pour in the soy sauce. Mix everything well.\n\nAdd roti pieces: Finally, add the chopped Godhamba roti pieces. Toss and mix everything thoroughly to combine. Let it cook for another 2-3 minutes so the flavors meld together.\n\nFinal touch: Adjust seasoning with salt and pepper if needed. Toss in fresh curry leaves if you have them.\n\nServe: Garnish with chopped spring onions or coriander leaves. Serve hot with a side of curry or chutney if you like.</string>
+<string name="kottu_tips">* You can substitute chicken with beef, mutton, or keep it vegetarian by omitting meat and adding tofu or paneer.\n* For extra flavor, add a tablespoon of roasted curry powder.\n* Serve with a side of spicy Sri Lankan curry for an authentic experience.\n* Leftover roti or paratha works best for this recipe.\n* Adjust spice levels according to your preference.</string>
+
+<!--  Explore Recipes Screen -->
+<string name="explore_recipes_title">Explore Recipes</string>
+<string name="search_emoji">🔍</string>
+<string name="explore_by_meal_title">🍽 Explore by Meal Type</string>
+<string name="meal_type_breakfast">Breakfast</string>
+<string name="meal_type_lunch">Lunch</string>
+<string name="meal_type_dinner">Dinner</string>
+<string name="meal_type_desserts">Desserts</string>
+<string name="explore_by_culture_title">🌍 Explore by Culture</string>
+<string name="culture_sinhala">Sinhala</string>
+<string name="culture_tamil">Tamil</string>
+<string name="culture_muslim">Muslim</string>
+<string name="tip_of_the_day_label">💡 Tip of the Day</string>
+<string name="tip_of_the_day_text">Roast your curry powder before cooking to enhance aroma!</string>
+<string name="bottom_nav_emoji_home">🏠</string>
+<string name="bottom_nav_emoji_history">📚</string>
+<string name="bottom_nav_emoji_favorites">⭐</string>
+<string name="bottom_nav_emoji_profile">👤</string>
+
+<!--  History Screen -->
+<string name="history_title">View History</string>
+<string name="search_history_hint">Search history</string>
+<string name="delete_button_desc">Delete</string>
+<string name="history_item_pol_roti">Pol Roti</string>
+<string name="history_item_kesari">Kesari</string>
+<string name="history_item_cashew_curry">Cashew Curry</string>
+<string name="history_item_mango_curry">Mango Curry</string>
+<string name="history_item_watalappan">Watalappan</string>
+<string name="history_timestamp_today_1030">Today 10:30</string>
+<string name="history_timestamp_today_1100">Today 11:00</string>
+<string name="history_timestamp_today_1130">Today 11:30</string>
+<string name="history_timestamp_today_1200">Today 12:00</string>
+<string name="history_timestamp_today_1230">Today 12:30</string>
+<string name="history_image_desc_pol_roti">Pol Roti</string>
+<string name="history_image_desc_kesari">Kesari</string>
+<string name="history_image_desc_cashew_curry">Cashew Curry</string>
+<string name="history_image_desc_mango_curry">Mango Curry</string>
+<string name="history_image_desc_watalappan">Watalappan</string>
+
+<!-- Profile Screen Strings -->
+<string name="back_button_desc_profile">Navigate back to previous screen</string>
+<string name="settings_button_desc">Open application settings</string>
+<string name="profile_picture_desc">User\'s profile picture</string>
+<string name="profile_user_name">Aathika</string>
+<string name="profile_user_email">aathika@gmail.com</string>
+<string name="profile_user_location">Colombo, Sri Lanka</string>
+<string name="profile_user_level">Beginner Chef</string>
+<string name="profile_favorite_cuisine">Favorite Cuisine: Desserts</string>
+<string name="profile_member_since">Member since: Jan 2025</string>
+<string name="profile_favorites_count">6</string>
+<string name="profile_favorites_label">Favorites</string>
+<string name="profile_recipes_tried_count">3</string>
+<string name="profile_recipes_tried_label">Recipes Tried</string>
+<string name="profile_recent_activity_label">Recent Activity</string>
+<string name="profile_activity_watalappan">Watalappan</string>
+<string name="profile_activity_watalappan_category">Dessert</string>
+<string name="profile_activity_kiri_bath">Kiri Bath</string>
+<string name="profile_activity_kiri_bath_category">Breakfast</string>
+<string name="profile_achievements_label">🏆 Achievements</string>
+<string name="profile_achievement_recipe_explorer">Recipe Explorer</string>
+<string name="profile_achievement_sweet_tooth">Sweet Tooth</string>
+<string name="profile_achievement_curry_master">Curry Master</string>
+
+<!-- Favorites Screen -->
+<string name="favorites_title">Favorites</string>
+<string name="favorite_item_biriyani">Biriyani</string>
+<string name="favorite_item_upma">Upma</string>
+<string name="favorite_item_dhal_curry">Dhal Curry</string>
+<string name="favorite_item_kevum">Kevum</string>
+<string name="favorite_item_string_hopper">String Hopper</string>
+<string name="favorite_item_jilebi">Jilebi</string>
+<string name="favorite_item_helapa">Helapa</string>
+<string name="category_lunch">Lunch</string>
+<string name="category_breakfast">Breakfast</string>
+<string name="category_dessert">Dessert</string>
+<string name="content_desc_back_button">Back</string>
+<string name="content_desc_settings_button">Settings</string>
+<string name="content_desc_unfavorite_button">Unfavorite</string>
+<string name="content_desc_biriyani_image">Biriyani</string>
+<string name="content_desc_upma_image">Upma</string>
+<string name="content_desc_dhal_curry_image">Dhal Curry</string>
+<string name="content_desc_kevum_image">Kevum</string>
+<string name="content_desc_string_hopper_image">String Hopper</string>
+<string name="content_desc_jilebi_image">Jilebi</string>
+<string name="content_desc_helapa_image">Helapa</string>
+
+
+
+
+<!--  Settings Screen Strings -->
+
+<string name="settings_title">Settings</string>
+<string name="settings_back_button_desc">Navigate back from settings</string>
+<string name="settings_section_account">Account Settings</string>
+<string name="settings_option_change_password">Change Password</string>
+<string name="settings_option_change_email_phone">Change Email/Phone</string>
+<string name="settings_option_edit_profile">Edit Profile</string>
+<string name="settings_option_delete_account">Delete Account</string>
+<string name="settings_section_preferences">App Preferences</string>
+<string name="settings_option_language">Language</string>
+<string name="settings_option_font_size">Font Size</string>
+<string name="settings_section_notifications">Notification Settings</string>
+<string name="settings_option_daily_tips">Daily Tips</string>
+<string name="settings_option_new_recipes">New Recipes</string>
+<string name="settings_option_reminder_to_cook">Reminder to Cook</string>
+<string name="settings_section_privacy">Privacy Settings</string>
+<string name="settings_option_manage_data">Manage Data Sharing</string>
+<string name="settings_option_clear_history">Clear Search History</string>
+<string name="settings_option_logout">Logout</string>
+<string name="settings_section_support">Support</string>
+<string name="settings_nav_button_desc">Navigate to %1$s</string>
+
+    <!-- Bottom Navigation Labels -->
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_history">History</string>
+    <string name="bottom_nav_favorites">Favorites</string>
+    <string name="bottom_nav_profile">Profile</string>
+</resources>
